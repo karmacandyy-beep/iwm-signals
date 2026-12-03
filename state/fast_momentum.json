@@ -1,17 +1,29 @@
 {
   "version": 1,
-  "day": "2026-11-13",
+  "day": "2026-12-03",
   "position": null,
-  "last_signal": null,
-  "losses": 0,
+  "last_signal": "IWM-1m-2026-12-03T17:50:00+00:00-CALL",
+  "losses": 1,
   "outbox": [],
   "receipts": [
     {
-      "event_id": "2026-11-13-stale",
-      "server_message_id": "lPNmdW8oF0DB",
+      "event_id": "2026-12-03-stale",
+      "server_message_id": "VdY6tTUBxcvA",
+      "server_accepted": true,
+      "phone_receipt_verified": false
+    },
+    {
+      "event_id": "IWM-1m-2026-12-03T17:50:00+00:00-CALL",
+      "server_message_id": "GbiOzLj0Bdbn",
+      "server_accepted": true,
+      "phone_receipt_verified": false
+    },
+    {
+      "event_id": "IWM-1m-2026-12-03T17:50:00+00:00-CALL-exit",
+      "server_message_id": "4j4JiP7aidAy",
       "server_accepted": true,
       "phone_receipt_verified": false
     }
   ],
-  "health_alerted": true
+  "health_alerted": false
 }
