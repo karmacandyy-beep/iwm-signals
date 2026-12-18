@@ -1,38 +1,50 @@
 {
   "version": 1,
-  "day": "2026-12-17",
+  "day": "2026-12-18",
   "position": null,
-  "last_signal": "IWM-1m-2026-12-17T20:30:00+00:00-CALL",
-  "losses": 2,
+  "last_signal": "IWM-1m-2026-12-18T20:27:00+00:00-CALL",
+  "losses": 1,
   "outbox": [],
   "receipts": [
     {
-      "event_id": "2026-12-17-stale",
-      "server_message_id": "CgcdrSKlOALg",
+      "event_id": "2026-12-18-stale",
+      "server_message_id": "lnQu3msKl33w",
       "server_accepted": true,
       "phone_receipt_verified": false
     },
     {
-      "event_id": "IWM-1m-2026-12-17T18:55:00+00:00-CALL",
-      "server_message_id": "BbDHU13cDJjr",
+      "event_id": "IWM-1m-2026-12-18T19:44:00+00:00-CALL",
+      "server_message_id": "GzoIYJTowdCQ",
       "server_accepted": true,
       "phone_receipt_verified": false
     },
     {
-      "event_id": "IWM-1m-2026-12-17T18:55:00+00:00-CALL-exit",
-      "server_message_id": "0b8CCVBW13RX",
+      "event_id": "IWM-1m-2026-12-18T19:44:00+00:00-CALL-exit",
+      "server_message_id": "2ljZb1hKY3pg",
       "server_accepted": true,
       "phone_receipt_verified": false
     },
     {
-      "event_id": "IWM-1m-2026-12-17T20:30:00+00:00-CALL",
-      "server_message_id": "nbfIEgNXm3C8",
+      "event_id": "IWM-1m-2026-12-18T19:57:00+00:00-CALL",
+      "server_message_id": "QsD033k4NlxX",
       "server_accepted": true,
       "phone_receipt_verified": false
     },
     {
-      "event_id": "IWM-1m-2026-12-17T20:30:00+00:00-CALL-exit",
-      "server_message_id": "ISfMt5sdbxsg",
+      "event_id": "IWM-1m-2026-12-18T19:57:00+00:00-CALL-exit",
+      "server_message_id": "Eq4DrNxHtx6l",
+      "server_accepted": true,
+      "phone_receipt_verified": false
+    },
+    {
+      "event_id": "IWM-1m-2026-12-18T20:27:00+00:00-CALL",
+      "server_message_id": "AF2cgUUUBiBz",
+      "server_accepted": true,
+      "phone_receipt_verified": false
+    },
+    {
+      "event_id": "IWM-1m-2026-12-18T20:27:00+00:00-CALL-exit",
+      "server_message_id": "bjta71NR3hNG",
       "server_accepted": true,
       "phone_receipt_verified": false
     }
