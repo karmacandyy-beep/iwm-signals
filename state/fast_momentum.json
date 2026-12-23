@@ -1,38 +1,38 @@
 {
   "version": 1,
-  "day": "2026-12-22",
+  "day": "2026-12-23",
   "position": null,
-  "last_signal": "IWM-1m-2026-12-22T20:31:00+00:00-PUT",
-  "losses": 1,
+  "last_signal": "IWM-1m-2026-12-23T20:38:00+00:00-CALL",
+  "losses": 2,
   "outbox": [],
   "receipts": [
     {
-      "event_id": "2026-12-22-stale",
-      "server_message_id": "HACwiFp0zz4n",
+      "event_id": "2026-12-23-stale",
+      "server_message_id": "PxJKqnBeyExq",
       "server_accepted": true,
       "phone_receipt_verified": false
     },
     {
-      "event_id": "IWM-1m-2026-12-22T20:01:00+00:00-PUT",
-      "server_message_id": "WcJXTQoxU9P2",
+      "event_id": "IWM-1m-2026-12-23T20:25:00+00:00-CALL",
+      "server_message_id": "RhxHzKcNgm3x",
       "server_accepted": true,
       "phone_receipt_verified": false
     },
     {
-      "event_id": "IWM-1m-2026-12-22T20:01:00+00:00-PUT-exit",
-      "server_message_id": "BYjKRjAqe4up",
+      "event_id": "IWM-1m-2026-12-23T20:25:00+00:00-CALL-exit",
+      "server_message_id": "DZ2blJINbqoI",
       "server_accepted": true,
       "phone_receipt_verified": false
     },
     {
-      "event_id": "IWM-1m-2026-12-22T20:31:00+00:00-PUT",
-      "server_message_id": "uy4ti9YB0mPA",
+      "event_id": "IWM-1m-2026-12-23T20:38:00+00:00-CALL",
+      "server_message_id": "QDHkL8uaKgwB",
       "server_accepted": true,
       "phone_receipt_verified": false
     },
     {
-      "event_id": "IWM-1m-2026-12-22T20:31:00+00:00-PUT-exit",
-      "server_message_id": "nw8YbY9vVYg9",
+      "event_id": "IWM-1m-2026-12-23T20:38:00+00:00-CALL-exit",
+      "server_message_id": "n5D7LefFlgIA",
       "server_accepted": true,
       "phone_receipt_verified": false
     }
