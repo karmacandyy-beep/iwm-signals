@@ -1,26 +1,14 @@
 {
   "version": 1,
-  "day": "2026-12-30",
+  "day": "2026-12-31",
   "position": null,
-  "last_signal": "IWM-1m-2026-12-30T20:43:00+00:00-PUT",
-  "losses": 1,
+  "last_signal": "IWM-1m-2026-12-31T20:35:00+00:00-CALL",
+  "losses": 0,
   "outbox": [],
   "receipts": [
     {
-      "event_id": "2026-12-30-stale",
-      "server_message_id": "9jjF47HyIS1B",
-      "server_accepted": true,
-      "phone_receipt_verified": false
-    },
-    {
-      "event_id": "IWM-1m-2026-12-30T20:43:00+00:00-PUT",
-      "server_message_id": "qACGHYBGypgI",
-      "server_accepted": true,
-      "phone_receipt_verified": false
-    },
-    {
-      "event_id": "IWM-1m-2026-12-30T20:43:00+00:00-PUT-exit",
-      "server_message_id": "HtCYSHeiNXwX",
+      "event_id": "2026-12-31-stale",
+      "server_message_id": "lFXTfom5l7oK",
       "server_accepted": true,
       "phone_receipt_verified": false
     }
